@@ -1,0 +1,11 @@
+{
+  "name": "ocean-drum",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "sus_1": "OceanDrum_Sus_1_Mid.wav",
+    "sus_2": "OceanDrum_Sus_2_Mid.wav",
+    "sus_3": "OceanDrum_Sus_3_Mid.wav"
+  }
+}
